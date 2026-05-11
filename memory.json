@@ -1,0 +1,65 @@
+[
+  {
+    "user": "hello test",
+    "response": {
+      "results": [
+        {
+          "cmd": "none",
+          "output": "",
+          "msg": "Hello, test."
+        }
+      ],
+      "msg": "Hello, test."
+    }
+  },
+  {
+    "user": "hello. what can ypu do?",
+    "response": {
+      "results": [
+        {
+          "cmd": "none",
+          "output": "",
+          "msg": "I can execute system, file, network, and information commands per your request."
+        }
+      ],
+      "msg": "I can execute system, file, network, and information commands per your request."
+    }
+  },
+  {
+    "user": "hello. what can ypu do?",
+    "response": {
+      "results": [
+        {
+          "cmd": "none",
+          "output": "",
+          "msg": "I can execute system, file, network, and information commands per your request."
+        }
+      ],
+      "msg": "I can execute system, file, network, and information commands per your request."
+    }
+  },
+  {
+    "user": "hello. what can ypu do?",
+    "response": {
+      "results": [
+        {
+          "cmd": "none",
+          "output": "",
+          "msg": "I can execute system, file, network, and information commands per your request."
+        }
+      ]
+    }
+  },
+  {
+    "user": "hi",
+    "response": {
+      "results": [
+        {
+          "cmd": "none",
+          "output": "",
+          "msg": "Hello"
+        }
+      ]
+    }
+  }
+]
